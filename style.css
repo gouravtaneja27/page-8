@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inconsolata:wght@200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+table,
+tr,
+th,
+td {
+    padding: 20px;
+    border-spacing: 0;
+}
+.container {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+    height: 100vh;
+}
+
+.heading {
+   font-family: "DM Sans";
+font-weight: 700;
+font-size: 42px;
+line-height: 52px;
+letter-spacing: -0.4px;
+text-align: center;
+color: #1E0E62;
+
+}
+
+.text {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    color: #15143966;
+    text-transform: uppercase;
+     /* padding: 25px;
+    border-radius: 5px; */
+}
+
+.text-1 {
+font-family: DM Sans;
+font-weight: 700;
+font-size: 14px;
+line-height: 26px;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: #15143966;
+}
+
+.features {
+   font-family: "DM Sans";
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0px;
+color: #1E0E62;
+}
+
+.none {
+    color: #15143966;
+}
+
+.free {
+    font-family: "DM Sans";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: #1E0E62;
+}
+
+.pro {
+    font-family: "DM Sans";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: #1E0E62;
+}
+
+.color {
+    background: #EBEAED;
+    /* width: 970px;
+    height: 70px;
+    border-radius: 5px; */
+}
+
+section {
+    min-height: 100vh;
+     display: flex; 
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 20px;
+} 
+.table {
+    overflow-x: auto;
+}
+/* table {
+    border-collapse: collapse;
+    width: 100%;
+}  */
+  
